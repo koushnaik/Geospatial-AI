@@ -7,6 +7,8 @@
 [![Dataset](https://img.shields.io/badge/Dataset-INDOFLOODS%20(BAMS%202024)-orange.svg)](#primary-dataset)
 [![Sensors](https://img.shields.io/badge/Satellite-Sentinel--1%20SAR%20(Sen1Floods11)-purple.svg)](#satellite-segmentation)
 
+
+
 GeoFlood AI is an enterprise-grade, scientifically validated artificial intelligence system engineered for **Three-Class Flood Occurrence & Severity Prediction** (`No Flood`, `Flood`, and `Severe Flood`) and **Satellite SAR Flood Water Extent Segmentation** across river basins.
 
 The system combines 55 years of hydrometric records from the Indian Central Water Commission (CWC), watershed geomorphology, antecedent precipitation dynamics, cooperative game-theoretic explainability (SHAP), and deep learning segmentation on Sentinel-1 Synthetic Aperture Radar (SAR) imagery.
